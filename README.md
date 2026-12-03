@@ -52,7 +52,7 @@
 |---|---|---|
 | 📓 | **[curso-ada-python](https://github.com/virginia-mariuba/curso-ada-python)** | Exercícios básicos de python |
 | 📊 | **[projeto-curso-ada-python](https://github.com/virginia-mariuba/projeto-curso-ada-python)** | Jogo: pedra, papel ou tesoura |
-| 🧪 | **[nome-do-projeto-3](https://github.com/virginia-mariuba/nome-do-projeto-3)** | Breve descrição do que ele faz |
+| 🧪 | **[my-lovely-planner](https://github.com/virginia-mariuba/my-lovely-planner)** | Planner para organização |
 
 ---
 
